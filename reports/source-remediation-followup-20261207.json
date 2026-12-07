@@ -1,0 +1,82 @@
+{
+  "production_ready": false,
+  "status": "CANDIDATE_REQUIRES_FRESH_CI",
+  "version": 4,
+  "parent": "06d8f78034f76aa9857c7fdcf57e87a4205f2d8f",
+  "baseline_full_suite": {
+    "audited_source": "f1a4d509c7c30c4ab41df7e7ea70475eead4a06e",
+    "run_url": "https://github.com/elon00/qmoosa-1000/actions/runs/47768014655",
+    "job_id": 146457654441,
+    "tests": {
+      "command": [
+        "/home/runner/work/_temp/qmoosa-validation-envs/8b90c71b97e53e58ef45d3fb918632f1fd506a78cdb0059f5060f460c1262bd8/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "--import-mode=importlib"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.511,
+      "output_sha256": "e7912a9f4785cd6e2c3fd5942d915ef4b22da0afb55fb2afd7a182affddbd43f",
+      "tail": "........................................................                 [100%]\n56 passed in 0.29s\n"
+    },
+    "lint": {
+      "command": [
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python",
+        "-m",
+        "ruff",
+        "check",
+        ".",
+        "--extend-select",
+        "I,UP,EXE",
+        "--target-version",
+        "py311"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.024,
+      "output_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+      "tail": "All checks passed!\n"
+    },
+    "dependency_consistency": {
+      "command": [
+        "/home/runner/work/_temp/qmoosa-validation-envs/8b90c71b97e53e58ef45d3fb918632f1fd506a78cdb0059f5060f460c1262bd8/bin/python",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.449,
+      "output_sha256": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09",
+      "tail": "No broken requirements found.\n"
+    }
+  },
+  "followup": {
+    "scope": "Zero decay in initial year, exact/full reported balance burns, oversized burns, reporting-range overflow; latent Cargo failure propagation",
+    "entries": [
+      {
+        "path": "src/qmoosa_core/tokenomics_launchpad.py",
+        "mode": "100644",
+        "sha": "d8145c645b42a0cdce646ff3bdcff9cc8ce88a1d"
+      },
+      {
+        "path": "tests/test_tokenomics_edges.py",
+        "mode": "100644",
+        "sha": "9828b614ebfd95ff42eeee4ca950558327cc5054"
+      },
+      {
+        "path": ".github/workflows/global-readiness.yml",
+        "mode": "100644",
+        "sha": "48f063de2f5ae8a106a54655b237ec32d354f5f4"
+      },
+      {
+        "path": "SECURITY_READINESS.json",
+        "mode": "100644",
+        "sha": "cd73ed599c44a408607555be261961c643d25932"
+      }
+    ],
+    "shared_execution_url": "https://github.com/elon00/qmoosa-1000/actions/runs/47776667365",
+    "observed_shared_execution_status": "PENDING_AT_LAST_REFRESH",
+    "repository_ci": "PENDING"
+  },
+  "formal_and_economic_hold": "Existing generic paid-mint/cap Lean models and actual daily Solidity issuance require further correction before release"
+}
